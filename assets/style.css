@@ -1,0 +1,171 @@
+.stApp {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+}
+
+.stMarkdown h1 {
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.stMarkdown p {
+    color: rgba(255, 255, 255, 0.9);
+    text-align: center;
+}
+
+.stMetric {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    padding: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.stMetric label {
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.stMetric .css-1dp5vir {
+    color: #ffffff !important;
+    font-size: 28px !important;
+    font-weight: bold;
+}
+
+.stProgress {
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.stProgress .st-bb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+}
+
+.stProgress .st-bc {
+    background: linear-gradient(90deg, #10b981, #34d399);
+    border-radius: 10px;
+}
+
+.stButton button {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(240, 147, 251, 0.4);
+}
+
+.stButton button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(240, 147, 251, 0.6);
+}
+
+.stButton button:active {
+    transform: translateY(-1px);
+}
+
+.result-card {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    color: white;
+    padding: 20px;
+    border-radius: 16px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 10px 0;
+    animation: pulse 1s ease-out;
+    box-shadow: 0 8px 32px rgba(79, 172, 254, 0.4);
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.stDataFrame {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.stDataFrame th {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    font-weight: bold;
+}
+
+.stDataFrame td {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.stSidebar {
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+.stSidebar h2 {
+    color: #ffffff;
+}
+
+.stSidebar label {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.stSidebar p {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.stTextArea textarea {
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    color: white;
+}
+
+.stFileUploader {
+    border: 2px dashed rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.stFileUploader:hover {
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+.stSlider {
+    color: #ffffff;
+}
+
+.stSlider div {
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.stDivider {
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.stSuccess {
+    background: rgba(16, 185, 129, 0.2) !important;
+    border: 1px solid rgba(16, 185, 129, 0.5) !important;
+}
+
+.stWarning {
+    background: rgba(251, 191, 36, 0.2) !important;
+    border: 1px solid rgba(251, 191, 36, 0.5) !important;
+}
